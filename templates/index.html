@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Parvez Saiyed - Data Analyst Portfolio">
+    <meta name="author" content="Parvez Saiyed">
+
+    <title>Parvez Saiyed - Data Analyst</title>
+
+    <link rel="shortcut icon" href="{{ url_for('static', filename='images/gt_favicon.png') }}">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="http://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.no-icons.min.css" rel="stylesheet">
+    <!-- Icon font -->
+    <link href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css" rel="stylesheet">
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+
+<header id="header">
+    <div id="head" class="parallax" parallax-speed="1">
+        <h1 id="logo" class="text-center">
+            <img class="img-circle" src="{{ url_for('static', filename='images/parvez.jpg') }}" alt="Parvez Saiyed">
+            <span class="title">Parvez Saiyed</span>
+            <span class="tagline">Data Analyst | BI Enthusiast | Turning Data into Insights</span>
+        </h1>
+    </div>
+
+    <nav class="navbar navbar-default navbar-sticky">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-main">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+
+            <div class="navbar-collapse collapse" id="navbar-main">
+                <ul class="nav navbar-nav">
+                    <li class="active"><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#technical-skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main id="main">
+    <div class="container">
+
+        <!-- About -->
+        <section id="about" class="post">
+            <header class="entry-header">
+                <h1 class="entry-title">About Me</h1>
+            </header>
+            <div class="entry-content">
+                <p>
+                    I’m a results-driven Data Analyst with expertise in transforming complex datasets into meaningful insights that support strategic decision-making. 
+                    Skilled in business intelligence tools like Power BI and Tableau, I have a strong foundation in Python, SQL, and statistical analysis. 
+                    Currently based in Canada, I’m passionate about data storytelling, problem-solving, and building impactful dashboards that blend functionality with intuitive design.
+                </p>
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section id="technical-skills" class="post">
+            <header class="entry-header">
+                <h1 class="entry-title">Technical Skills</h1>
+            </header>
+            <div class="entry-content">
+                <ul>
+                    <li><strong>Languages:</strong> Python, SQL, HTML/CSS, JavaScript</li>
+                    <li><strong>Data Visualization:</strong> Power BI, Tableau, Matplotlib</li>
+                    <li><strong>Data Analysis:</strong> Pandas, NumPy, Excel (Advanced)</li>
+                    <li><strong>Databases:</strong> MySQL, PostgreSQL</li>
+                    <li><strong>Other Tools:</strong> Git, Jupyter Notebook</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="post">
+            <header class="entry-header">
+                <h1 class="entry-title">Experience</h1>
+            </header>
+            <div class="entry-content">
+                <h3>D-Mart India, Big Bazaar, India Mart (Canada)</h3>
+                <p>Data & Operations Support (2024)</p>
+                <ul>
+                    <li>Worked with sales and inventory data to improve operational efficiency.</li>
+                    <li>Assisted in analyzing product performance and customer trends.</li>
+                </ul>
+
+                <h3>Parul University – Projections Tech Fest</h3>
+                <p>Event Coordinator & Core Member (2021–2023)</p>
+                <ul>
+                    <li>Planned and executed large-scale technical events with 1,000+ participants.</li>
+                    <li>Collaborated with cross-functional teams for smooth event operations.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="post">
+            <header class="entry-header">
+                <h1 class="entry-title">Education</h1>
+            </header>
+            <div class="entry-content">
+                <h3>Durham College, Canada</h3>
+                <p>Post Graduate Certificate – Artificial Intelligence Analysis, Design, and Implementation</p>
+                <p>Post Graduate Certificate – Data Analytics for Business Decision Making</p>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section id="certifications" class="post">
+            <header class="entry-header">
+                <h1 class="entry-title">Certifications</h1>
+            </header>
+            <div class="entry-content">
+                <ul>
+                    <li>Power BI Data Analyst Associate (Microsoft)</li>
+                    <li>Python for Data Science (Coursera)</li>
+                    <li>Advanced SQL for Data Analysis</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="post">
+            <header class="entry-header">
+                <h1 class="entry-title">Projects</h1>
+            </header>
+            <div class="entry-content">
+                <ul>
+                    <li><strong>Chef AI</strong> – AI-powered smart kitchen assistant.</li>
+                    <li><strong>Global Superstore Dashboard</strong> – Interactive Power BI sales analysis.</li>
+                    <li><strong>Fuel Efficiency Prediction</strong> – Machine learning model for MPG prediction.</li>
+                </ul>
+            </div>
+        </section>
+
+    </div>
+</main>
+
+<footer id="footer" class="topspace">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 widget">
+                <h3 class="widget-title">Contact</h3>
+                <div class="widget-body">
+                    <p><a href="mailto:parvez.saiyed@example.com">parvez.saiyed@example.com</a></p>
+                </div>
+            </div>
+
+            <div class="col-md-6 widget">
+                <h3 class="widget-title">Follow Me</h3>
+                <div class="widget-body">
+                    <p class="follow-me-icons">
+                        <a href="https://www.linkedin.com/in/parvezsaiyed" target="_blank"><i class="fa fa-linkedin"></i></a>
+                        <a href="https://github.com/Parvezx07" target="_blank"><i class="fa fa-github"></i></a>
+                        <a href="https://twitter.com/parvez" target="_blank"><i class="fa fa-twitter"></i></a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<footer id="underfooter">
+    <div class="container">
+        <p class="text-right">&copy; 2025 Parvez Saiyed. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script src="http://netdna.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.min.js"></script>
+</body>
+</html>
